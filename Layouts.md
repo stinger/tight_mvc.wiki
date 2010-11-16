@@ -16,9 +16,7 @@ An imaginary HTML5-enabled application layout could look like this:
         <title>TightMVC</title>
         <?php echo $helpers->include_css('application'); ?>
         <!--[if lt IE 9]>
-          <script
-          src="http://html5shim.googlecode.com/svn/trunk/html5.js">
-          </script>
+          <script src="http://html5shim.googlecode.com/svn/trunk/html5.js"></script>
         <![endif]-->
         <?php echo $helpers->include_js('application'); ?>
       </head>
