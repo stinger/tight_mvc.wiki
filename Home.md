@@ -1,0 +1,1 @@
+Welcome to the tight_mvc wiki!
